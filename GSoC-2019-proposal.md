@@ -81,7 +81,7 @@ I've took into account [Zil0's matrix-python-sdk timeline](https://github.com/Zi
 
 + Update the epic at the github repo
 + Get more familiar with the library and e2ee libs
-+ Upstream kitsune's groundwork from `kitsune-e2ee` branch
++ [Upstream](https://github.com/a-andreyev/libqmatrixclient/tree/aa13q-E2EE) kitsune's groundwork from `kitsune-e2ee` branch
 + Discuss implementation options
 
 ### May
