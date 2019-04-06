@@ -33,7 +33,7 @@ It will be covered if time permits.
 + Keys backup
 + Attachments
 + Fancy device verifying UI/UX
-+ Anything else or move some part from basic use-cases during discussion
++ Anything else or move some part from basic use-cases during the discussion
 
 ## Structure
 
@@ -47,7 +47,7 @@ Basic structure:
 
 ```
                               +--------------------------+
-                              |Quaternion/qmc example/etc|
+                              |Quaternion/qmc-example/etc|
 +------------------+          +--------------------------+
 |      CS API      |  <---->  |     libQMatrixClient     |
 +------------------+          +-----------+--------------+
@@ -64,10 +64,10 @@ Basic structure:
 
 ## Implementation
 
-Deployment. Local test server is going to be used to not mess up the public server. I've already [deployed it](https://github.com/TelepathyIM/telepathy-tank/wiki/Troubleshooting#debug-with-local-matrix-server), `qmc-example` from qmatrixclient library is going to be used for tests.
+Deployment. A local test server is going to be used to not mess up the public server. I've already [deployed it](https://github.com/TelepathyIM/telepathy-tank/wiki/Troubleshooting#debug-with-local-matrix-server), `qmc-example` from qmatrixclient library is going to be used for tests.
 
-Related work. Thanks to kitsune, I've found there are [New Vector's SDKs for Riot](https://github.com/vector-im/) and there's E2EE code for [nheko](https://github.com/Nheko-Reborn/nheko) currently mantained by [red_sky](https://matrix.to/#/@red_sky:ocean.joedonofry.com
-). Hubert also pointed that there's [Zil0's python SDK PRs from last year](https://github.com/matrix-org/matrix-python-sdk/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3AZil0+) with the [related issue](https://github.com/matrix-org/matrix-python-sdk/issues/100), which could be used for time costs estimation. All mentioned projects could be used as reference hints.
+Related work. Thanks to kitsune, I've found there are [New Vector's SDKs for Riot](https://github.com/vector-im/) and there's E2EE code for [nheko](https://github.com/Nheko-Reborn/nheko) currently maintained by [red_sky](https://matrix.to/#/@red_sky:ocean.joedonofry.com
+). Hubert also pointed out that there's [Zil0's python SDK PRs from last year](https://github.com/matrix-org/matrix-python-sdk/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3AZil0+) with the [related issue](https://github.com/matrix-org/matrix-python-sdk/issues/100), which could be used for time costs estimation. All the mentioned projects could be used as reference hints.
 
 Tools and current state. [Libolm](https://git.matrix.org/git/olm) is going to be used as an underlying library. There's even an [oldish branch in libQMatrixClient code](https://github.com/QMatrixClient/libqmatrixclient/tree/kitsune-E2EE) that integrates it, plus some very initial code using it. Joe from nheko helped me with the details that libolm provides a good bit of stuff I'll need for the actual olm / Megolm handling, but it's lacking in access to crypto 'primitives'. Qt library is going to be used to provide those primitives.
 
@@ -75,7 +75,7 @@ Management. There's an ["epic" in the library's roadmap](https://github.com/QMat
 
 ## Timeline
 
-I've took into account [Zil0's matrix-python-sdk timeline](https://github.com/Zil0/matrix-python-sdk/wiki).
+I've taken into account [Zil0's matrix-python-sdk timeline](https://github.com/Zil0/matrix-python-sdk/wiki).
 
 ### Community Bonding Period
 
@@ -102,7 +102,7 @@ Week 3-4: *downloading the device list for users in the room*
 
 ### July
 
-Week 1: *Sending an encrypted messages*
+Week 1: *Sending encrypted messages*
 
 Week 2: *handling membership changes*
 
@@ -127,7 +127,7 @@ Week 3: *additional work*
 
 ## About Me
 
-I am a Ph.D. student in Computer Science from [ITMO University](http://www.ifmo.ru/), Saint Petersburg, Russia. I'm familiar with Qt/QML and working with Qt/QML at my daily part-time job at [Open Mobile Platform](http://omprussia.ru/). I'm interested in getting deeper into the topic of encrypted communications, especially in the context of Matrix project. The main reason I’m going to take part in GSoC with Matrix project is that I'm using libQMatrixClient by myself and stated contributing to it [recently](https://github.com/QMatrixClient/libqmatrixclient/pulls?utf8=%E2%9C%93&q=author%3Aa-andreyev+), while E2EE support is the most upvoted open [issue](https://github.com/QMatrixClient/Quaternion/issues/75).
+I am a Ph.D. student in Computer Science from [ITMO University](http://www.ifmo.ru/), Saint Petersburg, Russia. I'm familiar with Qt/QML and working with Qt/QML at my daily part-time job at [Open Mobile Platform](http://omprussia.ru/). I'm interested in getting deeper into the topic of encrypted communications, especially in the context of the Matrix project. The main reason I’m going to take part in GSoC with Matrix project is that I'm using libQMatrixClient by myself and stated contributing to it [recently](https://github.com/QMatrixClient/libqmatrixclient/pulls?utf8=%E2%9C%93&q=author%3Aa-andreyev+), while E2EE support is the most upvoted open [issue](https://github.com/QMatrixClient/Quaternion/issues/75).
 
 My Blog: https://aa13q.ru/
 
