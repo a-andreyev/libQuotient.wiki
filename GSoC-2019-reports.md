@@ -1,5 +1,5 @@
 # Google Summer of Code 2019
-# Matrix project contribution reports: libqmatrixclient end-to-end encryption
+# Matrix project contribution reports: libQuotient end-to-end encryption
 
 **Name**: Alexey Andreyev
 
