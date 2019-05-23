@@ -7,7 +7,7 @@
 
 **matrix**: [@aa13q:matrix.org](https://matrix.to/#/@aa13q:matrix.org)
 
-**Idea source**: ["Adding end-to-end encryption to more clients"](https://github.com/matrix-org/gsoc/blob/master/IDEAS.md#adding-end-to-end-encryption-to-more-clients)
+**Idea**: ["Adding end-to-end encryption to more clients"](https://summerofcode.withgoogle.com/projects/#5821516577505280)
 
 **Mentors**: [Alexey Rusakov](https://matrix.to/#/@kitsune:matrix.org), [Hubert Chathi](https://matrix.to/#/@uhoreg:matrix.org)
 
