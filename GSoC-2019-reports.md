@@ -26,7 +26,7 @@
 
 - **1st bonding week:** (6/05 - 12/05) formed manuals list, dived into the documentation. Formed a task to research libqtolm possible integration
 - **2nd bonding week:** (13/05 - 19/05) worked on a side task: ["User color coding"](https://github.com/quotient-im/libQuotient/wiki/User-color-coding-standard-draft-proposal), added PRs to the Quotient library and the Quaternion client.
-- **3rd bonding week:** (20/05 - 26/05)
+- **3rd bonding week:** (20/05 - 26/05) trying libqtolm integration options
 
 *Coding officially begins*
 
