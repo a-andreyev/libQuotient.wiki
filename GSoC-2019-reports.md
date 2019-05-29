@@ -11,12 +11,15 @@
 
 **Mentors**: [Alexey Rusakov](https://matrix.to/#/@kitsune:matrix.org), [Hubert Chathi](https://matrix.to/#/@uhoreg:matrix.org)
 
-## Weekly plan (20/05 - 26/05)
+## Weekly plan (27/05 - 02/06)
 
 - [ ] Update the epic at the github repo
-- [ ] Get more familiar with the library and e2ee libs, specs
-- [ ] Upstream kitsune's groundwork from kitsune-e2ee branch
-- [ ] Research libqtolm possible integration
+- [ ] Port `EncryptionManager` to qtolm
+- [ ] Implement creating and registering device keys
+- [ ] Implement creating and registering one-time keys
+- [ ] Implement configuring a room to use encryption
+- [ ] Handle incoming events (`m.room.encryption`, `m.room.encrypted`, `m.room_key` events)
+- [ ] Downloading the device list for users in the room
 
 ## Timeline
 
@@ -26,8 +29,8 @@
 
 - **1st bonding week:** (6/05 - 12/05) formed manuals list, dived into the documentation. Formed a task to research libqtolm possible integration
 - **2nd bonding week:** (13/05 - 19/05) worked on a side task: ["User color coding"](https://github.com/quotient-im/libQuotient/wiki/User-color-coding-standard-draft-proposal), added PRs to the Quotient library and the Quaternion client.
-- **3rd bonding week:** (20/05 - 26/05) trying libqtolm integration options
+- **3rd bonding week:** (20/05 - 26/05) trying libqtolm integration options: found qt5.10 qrandomgenerator usage
 
 *Coding officially begins*
 
-- **1st week:** (27/05 - 2/06)
+- **1st week:** (27/05 - 2/06): [added initial Qt<5.10 support to qtolm](https://gitlab.com/aa13q/libqtolm/commit/5bfc42417d8ee741d2f5a723a2939c895734b92b), [integrated qtolm to quotient](https://github.com/a-andreyev/libQuotient/commit/e081538272a292cc5982494120a6e8afbe7ccefd)
