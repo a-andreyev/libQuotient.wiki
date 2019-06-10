@@ -30,5 +30,5 @@
 *Coding officially begins*
 
 - **1st week:** (27/05 - 2/06): [added initial Qt<5.10 support to qtolm](https://gitlab.com/aa13q/libqtolm/commit/5bfc42417d8ee741d2f5a723a2939c895734b92b), [integrated qtolm to quotient](https://github.com/a-andreyev/libQuotient/commit/e081538272a292cc5982494120a6e8afbe7ccefd)
-- **2nd week:** (03/06 - 09/06) started working at issue quotient-im#87 "Upload device public keys". Saved for later (as TODO) a task of saving olm account pickle via qt5keychain. Formed
+- **2nd week:** (03/06 - 09/06) started working at issue quotient-im#87 "Upload device public keys". Saved for later (as TODO) a task of saving olm account pickle via qt5keychain.
 - **3rd week:** (10/06 - 16/06) working on "Upload one-time keys task", OneTimeKeysManager class.
