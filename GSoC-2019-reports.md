@@ -14,8 +14,8 @@
 ## Weekly plan
 
 - [ ] Update the epic at the github repo
-- [ ] Port `EncryptionManager` to qtolm
-- [ ] Implement creating and registering device keys
+- [ ] Implement `OneTimeKeysManager` with qtolm
+- [ ] * Implement qt5keychain based olm pickle saving
 - [ ] Implement creating and registering one-time keys
 - [ ] Implement configuring a room to use encryption
 - [ ] Handle incoming events (`m.room.encryption`, `m.room.encrypted`, `m.room_key` events)
@@ -30,4 +30,5 @@
 *Coding officially begins*
 
 - **1st week:** (27/05 - 2/06): [added initial Qt<5.10 support to qtolm](https://gitlab.com/aa13q/libqtolm/commit/5bfc42417d8ee741d2f5a723a2939c895734b92b), [integrated qtolm to quotient](https://github.com/a-andreyev/libQuotient/commit/e081538272a292cc5982494120a6e8afbe7ccefd)
-- **2nd week:** (03/06 - 09/06) started working at issue quotient-im#87 "Upload device public keys". Working on olm account pickle saving interface.
+- **2nd week:** (03/06 - 09/06) started working at issue quotient-im#87 "Upload device public keys". Saved for later (as TODO) a task of saving olm account pickle via qt5keychain. Formed
+- **3rd week:** (10/06 - 16/06) working on "Upload one-time keys task", OneTimeKeysManager class.
