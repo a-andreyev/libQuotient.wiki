@@ -11,6 +11,8 @@
 
 **Mentors**: [Alexey Rusakov](https://matrix.to/#/@kitsune:matrix.org), [Hubert Chathi](https://matrix.to/#/@uhoreg:matrix.org)
 
+**Working branch**: [aa13q-E2EE](https://github.com/a-andreyev/libQuotient/commits/aa13q-E2EE)
+
 ## Weekly plan
 
 - [ ] Update the epic at the github repo
