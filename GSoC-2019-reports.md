@@ -35,4 +35,4 @@
 - **2nd week:** (03/06 - 09/06) started working at issue quotient-im#87 "Upload device public keys". Saved for later (as TODO) a task of saving olm account pickle via qt5keychain.
 - **3rd week:** (10/06 - 16/06) worked on "Upload one-time keys task", OneTimeKeysManager class.
 - **4th week:** (17/06 - 23/06) finishing "Upload one-time keys task, moving from OneTimeKeysManager to EncryptionManager, changed settings API to appropriate `AccountSettings::encryptionAccountPickle`
-- **5th week:** (24/06 - 30/06) finished EncryptionManager implementation, working on handling incomining encryption events
+- **5th week:** (24/06 - 30/06) finished EncryptionManager implementation draft, pushed [PR](https://github.com/quotient-im/libQuotient/pull/329), planning to implement handling incoming encryption events
