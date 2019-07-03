@@ -36,3 +36,6 @@
 - **3rd week:** (10/06 - 16/06) worked on "Upload one-time keys task", OneTimeKeysManager class.
 - **4th week:** (17/06 - 23/06) finishing "Upload one-time keys task, moving from OneTimeKeysManager to EncryptionManager, changed settings API to appropriate `AccountSettings::encryptionAccountPickle`
 - **5th week:** (24/06 - 30/06) finished EncryptionManager implementation draft, pushed [PR](https://github.com/quotient-im/libQuotient/pull/329), planning to implement handling incoming encryption events
+
+
+- **6th week:** [olm PR](https://gitlab.matrix.org/matrix-org/olm/commit/aa0c9ab6b51d182cb78ab4cc75c81c0054765bde), [libQtOlm MR](https://gitlab.com/b0/libqtolm/merge_requests/3) about in-tree deps building. Time to finish first PR and focus on message receiving
