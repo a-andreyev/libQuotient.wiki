@@ -39,4 +39,4 @@
 
 
 - **6th week:** (01/07 - 07/07) [olm PR](https://gitlab.matrix.org/matrix-org/olm/commit/aa0c9ab6b51d182cb78ab4cc75c81c0054765bde), [libQtOlm MR](https://gitlab.com/b0/libqtolm/merge_requests/3) about in-tree dependencies building. Time to finish the first PR and focus on message receiving
-- **7th week:** (08/07 - 14/07) Implement `m.encrypted` events support
+- **7th week:** (08/07 - 14/07) minor [matrix-doc PR](https://github.com/matrix-org/matrix-doc/pull/2157) and [libQuotient PR](https://github.com/quotient-im/libQuotient/pull/333) about the constants naming. Implement `m.encrypted` events support
