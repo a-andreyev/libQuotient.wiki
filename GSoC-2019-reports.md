@@ -38,4 +38,5 @@
 - **5th week:** (24/06 - 30/06) finished EncryptionManager implementation draft, pushed [PR](https://github.com/quotient-im/libQuotient/pull/329), planning to implement handling incoming encryption events
 
 
-- **6th week:** (01/07 - 7/07) [olm PR](https://gitlab.matrix.org/matrix-org/olm/commit/aa0c9ab6b51d182cb78ab4cc75c81c0054765bde), [libQtOlm MR](https://gitlab.com/b0/libqtolm/merge_requests/3) about in-tree deps building. Time to finish first PR and focus on message receiving
+- **6th week:** (01/07 - 07/07) [olm PR](https://gitlab.matrix.org/matrix-org/olm/commit/aa0c9ab6b51d182cb78ab4cc75c81c0054765bde), [libQtOlm MR](https://gitlab.com/b0/libqtolm/merge_requests/3) about in-tree dependencies building. Time to finish the first PR and focus on message receiving
+- **7th week:** (08/07 - 14/07) Implement `m.encrypted` events support
