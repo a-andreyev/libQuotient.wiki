@@ -1,6 +1,3 @@
-Welcome to the libqmatrixclient wiki!
+# ARCHIVED
 
-# GSOC 2019
-
-+ [proposal](https://github.com/a-andreyev/libqmatrixclient/wiki/GSoC-2019-proposal)
-+ [reports](https://github.com/a-andreyev/libqmatrixclient/wiki/GSoC-2019-reports)
+[upstream libQuotient link](https://github.com/quotient-im/libQuotient/wiki/Google-Summer-of-Code)
